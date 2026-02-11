@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You</title>
+
+<!-- Premium Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Parisienne&family=Nunito:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff1f4, #f7cdd5);
+  font-family: 'Nunito', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  max-width: 420px;
+  width: 92%;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  color: #5a3b3b;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #7a5a5a;
+  margin-bottom: 25px;
+}
+
+/* ENVELOPES */
+.desk {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.envelope {
+  background: #ffe3ea;
+  border-radius: 18px;
+  padding: 30px 12px;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.1);
+  cursor: pointer;
+  position: relative;
+  animation: float 5s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.envelope:hover {
+  transform: translateY(-6px) scale(1.05);
+}
+
+.envelope::before {
+  content: "✉️";
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.envelope span {
+  font-family: 'Parisienne', cursive;
+  font-size: 1.15rem;
+  color: #6b4e4e;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 240, 245, 0.95);
+  display: none;
+  justify-content: center;
+  align-i
